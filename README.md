@@ -158,7 +158,7 @@ Open a new chat and ask **"Show me my Semust projects"**. The assistant calls `l
 
 ### Adding more Semust tools later
 
-`SEMUST_MCP_TOOLSETS` takes a comma-separated list, so one server can cover several sources: for example `"gsc,ga,gads"` for Search Console, Analytics and Ads together. `list_projects` is always included. Unset, empty or `all` loads all 82 tools, and a misspelt family name also loads everything (with a warning), so a typo never hides tools.
+`SEMUST_MCP_TOOLSETS` takes a comma-separated list, so one server can cover several sources: for example `"gsc,ga,gads"` for Search Console, Analytics and Ads together. `list_projects` is always included. Unset, empty or `all` loads every tool, and a misspelt family name also loads everything (with a warning), so a typo never hides tools.
 
 | Family | Tools | Family | Tools |
 | --- | --- | --- | --- |
@@ -223,7 +223,7 @@ More detail: [Semust MCP security guide](https://semust.com/en/docs/mcp/guides/s
 | Problem | Fix |
 | --- | --- |
 | The server does not appear | Quit the client completely and reopen it. Check that the path in `args` is absolute and that `python3` runs in a terminal. |
-| You see all 82 tools, not 9 | Your semust-mcp copy is older than 1.9.0. Run `git pull` in its folder and restart the client. |
+| You see all 90 tools, not 9 | Your semust-mcp copy is older than 1.9.0. Run `git pull` in its folder and restart the client. |
 | "Invalid API key" (401) | Copy the key again from Settings → MCP Setup; it may have expired or been revoked. |
 | "User not active" (403) | The Semust account needs an active plan or trial. |
 | "... not connected" | Connect the integration for that project in Semust, then ask again. |
@@ -260,7 +260,7 @@ The Semust MCP server is free and open source under the MIT license. The data it
 ## Learn more
 
 - [Rank Tracker MCP product page](https://semust.com/en/features/mcp/rank-tracker-mcp?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more) · [Türkçe sayfa](https://semust.com/ozellikler/mcp/siralama-takip-mcp?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more)
-- [Semust MCP: all 82 tools on one page](https://semust.com/en/features/mcp?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more) · [Türkçe](https://semust.com/ozellikler/mcp?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more)
+- [Semust MCP: all 90 tools on one page](https://semust.com/en/features/mcp?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more) · [Türkçe](https://semust.com/ozellikler/mcp?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more)
 - [Semust MCP installation guide](https://semust.com/en/docs/mcp/installation?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more) · [Kurulum rehberi (Türkçe)](https://semust.com/docs/mcp/installation?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more)
 - [Rank Tracker tool reference](https://semust.com/en/docs/mcp/tools/rank-tracker?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more) · [Türkçe](https://semust.com/docs/mcp/tools/rank-tracker?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more)
 - [AI Overview Tracker tool reference](https://semust.com/en/docs/mcp/tools/ai-rank-tracker?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more) · [Türkçe](https://semust.com/docs/mcp/tools/ai-rank-tracker?utm_source=github&utm_medium=referral&utm_campaign=rank-tracker-mcp&utm_content=learn_more)
